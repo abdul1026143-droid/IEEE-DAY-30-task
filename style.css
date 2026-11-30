@@ -1,0 +1,45 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    background: #f4f4f4;
+}
+
+h1 {
+    text-align: center;
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+#loading {
+    color: rgb(34, 15, 206);
+    font-weight: bold;
+}
+
+#error {
+    color: red;
+    background-color: #ffe5e5;
+    padding: 10px;
+    border: 1px solid rgb(195, 4, 4);
+    border-radius: 5px;
+}
+
+.post {
+    background: white;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px #ccc;
+}
+
+.post h3 {
+    text-transform: capitalize;
+}
+
+.post p {
+    line-height: 1.6;
+}
